@@ -297,21 +297,6 @@ ${form.mensagem}
             <div className="flex flex-wrap gap-4">
               <CircleBadge variant="outline" clickable size="lg">
                 <a
-                  href="https://github.com/matheusconaga"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  onClick={() => {
-                    trackEvent(ANALYTICS_EVENTS.GITHUB_PROFILE_CLICK, {
-                      page: window.location.pathname,
-                    });
-                  }}
-                >
-                  <FaGithub size={20} className="text-primary" />
-                </a>
-              </CircleBadge>
-
-              <CircleBadge variant="outline" clickable size="lg">
-                <a
                   href="https://www.linkedin.com/in/matheusconaga"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -323,6 +308,21 @@ ${form.mensagem}
                   }}
                 >
                   <FaLinkedin size={20} className="text-primary" />
+                </a>
+              </CircleBadge>
+
+              <CircleBadge variant="outline" clickable size="lg">
+                <a
+                  href="https://github.com/matheusconaga"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => {
+                    trackEvent(ANALYTICS_EVENTS.GITHUB_PROFILE_CLICK, {
+                      page: window.location.pathname,
+                    });
+                  }}
+                >
+                  <FaGithub size={20} className="text-primary" />
                 </a>
               </CircleBadge>
 

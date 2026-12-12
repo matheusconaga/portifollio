@@ -270,20 +270,6 @@ export default function Footer() {
 
             {/* SOCIALS */}
             <div className="flex items-center justify-center sm:justify-start gap-4">
-              <a
-                href="https://github.com/matheusconaga"
-                target="_blank"
-                rel="noreferrer"
-                onClick={() => {
-                  trackEvent(ANALYTICS_EVENTS.GITHUB_PROFILE_CLICK, {
-                    page: window.location.pathname,
-                  });
-                }}
-              >
-                <CircleBadge clickable size="md">
-                  <FaGithub size={22} className="text-primary" />
-                </CircleBadge>
-              </a>
 
               <a
                 href="https://linkedin.com/in/matheusconaga"
@@ -297,6 +283,21 @@ export default function Footer() {
               >
                 <CircleBadge clickable size="md">
                   <FaLinkedin size={22} className="text-primary" />
+                </CircleBadge>
+              </a>
+
+              <a
+                href="https://github.com/matheusconaga"
+                target="_blank"
+                rel="noreferrer"
+                onClick={() => {
+                  trackEvent(ANALYTICS_EVENTS.GITHUB_PROFILE_CLICK, {
+                    page: window.location.pathname,
+                  });
+                }}
+              >
+                <CircleBadge clickable size="md">
+                  <FaGithub size={22} className="text-primary" />
                 </CircleBadge>
               </a>
 
